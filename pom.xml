@@ -6675,4 +6675,16 @@
     </pluginRepository>
   </pluginRepositories>
 
+  <distributionManagement>
+    <repository>
+      <id>sosdocs</id>
+      <url>https://nexus.sosdocs.com.br/repository/nuxeo-sosdocs-releases/</url>
+    </repository>
+    <snapshotRepository>
+      <id>sosdocs</id>
+      <uniqueVersion>true</uniqueVersion>
+      <url>https://nexus.sosdocs.com.br/repository/nuxeo-sosdocs-snapshots/</url>
+    </snapshotRepository>
+  </distributionManagement>
+
 </project>
